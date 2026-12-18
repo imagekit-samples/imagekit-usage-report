@@ -1,0 +1,4 @@
+# Each run writes here. Reports and logs hold your account's real usage numbers.
+monitor/reports/
+monitor/logs/
+.DS_Store

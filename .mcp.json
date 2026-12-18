@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "imagekit_admin": {
+      "type": "http",
+      "url": "https://imagekit.io/mcp/admin"
+    }
+  }
+}
